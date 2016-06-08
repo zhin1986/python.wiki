@@ -20,7 +20,10 @@
 
 1、"abcd"+"efg"
 
-2、print "my name is %s zhin" % "zhang"
+2、占位符:"%s" 表示字符串占位符；"%d"表示数字的占位符 
+print "my name is %s zhin" % "zhang"
 my name is zhang zhin
+
+print "my name is %s zhin %s " % ("zhang","ddd")
 
 
