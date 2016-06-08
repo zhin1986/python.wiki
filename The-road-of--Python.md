@@ -25,4 +25,8 @@
 
 >>print "my name is %s zhin %s " % ("zhang","ddd")
 
+三、join
+>>a="adc"
+>>b="efg"
+>>"".join([a,b])
 
