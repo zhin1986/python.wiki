@@ -11,8 +11,9 @@
 >>print len(b)
 
 3、脚本：len.py
-`a="你牛".decode(utf-8)
-print len(a)`
+
+>>a="你牛".decode(utf-8)
+>>print len(a)
 
 ***
 二、字符串拼接
