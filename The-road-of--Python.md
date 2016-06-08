@@ -1,3 +1,4 @@
+
 ***
 一、计算中文长度（len）
 
@@ -25,8 +26,9 @@
 
 >>print "my name is %s zhin %s " % ("zhang","ddd")
 
-三、join
+3、join
 >>a="adc"
 >>b="efg"
 >>"".join([a,b])
+***
 
