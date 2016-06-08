@@ -12,7 +12,7 @@ print len(a)`
 >> a=u"你牛"
 >> print len(a)
 
-***
+
 
 3、python
 >> a="你牛"
@@ -20,7 +20,7 @@ print len(a)`
 >>print len(b)
 
 
-***
+
 二、字符串拼接
 
 ***
@@ -28,10 +28,10 @@ print len(a)`
 1、"abcd"+"efg"
 
 
-***
+
 
 2、print "my name is %s zhin" % "zhang"
 my name is zhang zhin
 
 
-***
+
