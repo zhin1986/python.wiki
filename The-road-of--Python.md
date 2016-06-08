@@ -18,3 +18,20 @@ print len(a)`
 >> a="你牛"
 >>b=a.decode(utf-8)
 >>print len(b)
+
+
+***
+二、字符串拼接
+
+***
+
+1、"abcd"+"efg"
+
+
+***
+
+2、print "my name is %s zhin" % "zhang"
+my name is zhang zhin
+
+
+***
