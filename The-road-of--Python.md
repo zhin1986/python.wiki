@@ -6,13 +6,11 @@
 
 `a="你牛".decode(utf-8)
 print len(a)`
-***
+
 2、python  
 
 >> a=u"你牛"
 >> print len(a)
-
-
 
 3、python
 >> a="你牛"
@@ -26,9 +24,6 @@ print len(a)`
 ***
 
 1、"abcd"+"efg"
-
-
-
 
 2、print "my name is %s zhin" % "zhang"
 my name is zhang zhin
