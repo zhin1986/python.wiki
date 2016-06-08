@@ -1,4 +1,7 @@
 一、计算中文长度（len）
+
+***
+
 1、脚本：len.py
 `a="你牛".decode(utf-8)
 print len(a)`
